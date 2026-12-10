@@ -12,6 +12,6 @@ redirect_from:
 {% include cv-template.html %}
 
 <div class="cv-download-links">
-  <a href="{{ base_path }}/files/cv.pdf" class="btn btn--primary">Download CV as PDF</a>
+  <a href="https://www.dropbox.com/scl/fi/2k092bgz6wh5timjt2agf/CurrentClarkCV.pdf?rlkey=y7d8by741s1dhmld33143letc&amp;raw=1" class="btn btn--primary">Download CV as PDF</a>
   <a href="{{ base_path }}" class="btn btn--inverse">View Markdown CV</a>
 </div>
